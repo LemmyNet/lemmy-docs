@@ -87,7 +87,7 @@ services:
       - backend
     logging: *a1
   postgres:
-    image: pgautoupgrade/pgautoupgrade:18-alpine
+    image: pgautoupgrade/pgautoupgrade:19-alpine
     hostname: postgres
     environment:
       - POSTGRES_USER=lemmy
