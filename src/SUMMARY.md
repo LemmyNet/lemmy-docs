@@ -38,6 +38,8 @@
 - [Overview](contributors/01-overview.md)
 - [Local Development](contributors/02-local-development.md)
 - [Docker Development](contributors/03-docker-development.md)
+- [Front-end Development](contributors/10-front-end-development.md)
+- [Front-end Contributors](contributors/11-front-end-contributors.md)
 - [API](contributors/04-api.md)
 - [Federation](contributors/05-federation.md)
 - [Resources](contributors/06-resources.md)
