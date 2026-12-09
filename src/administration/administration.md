@@ -23,6 +23,7 @@ Lemmy uses roughly 150 MB of RAM in the default Docker installation. CPU usage i
 - [Communick](https://communick.com/lemmy)
 - [Pethost](https://console.pethost.dev/?template=lemmy)
 - [Weeny Cloud](https://weeny.cloud/deploy/lemmy)
+- [NodeRings](https://noderings.com/deploy/lemmy)
 - [Simafri](https://www.simafri.com/en/guides/self-host-lemmy/)
 
 ### Other installation methods
