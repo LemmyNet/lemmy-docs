@@ -7,6 +7,7 @@
 - [Getting Started](users/01-getting-started.md)
 - [Media](users/02-media.md)
 - [Votes and Ranking](users/03-votes-and-ranking.md)
+- [Community Visibility](users/09-community-visibility.md)
 - [Moderation](users/04-moderation.md)
 - [Censorship Resistance](users/05-censorship-resistance.md)
 - [Fediverse Interaction](users/06-fediverse-interaction.md)
