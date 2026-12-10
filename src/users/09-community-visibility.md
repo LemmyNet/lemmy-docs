@@ -2,7 +2,7 @@
 
 Community moderators can limit who can view, or interact with, content in their communities, with the following types:
 
-| Visibility type      | Description                                                                        |
+| Visibility           | Description                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------- |
 | Public               | Any local or federated user can view and interact.                                 |
 | Unlisted             | Doesn't show up in public feeds, except to subscribed users.                       |
