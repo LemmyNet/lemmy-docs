@@ -1,4 +1,4 @@
-# Local Development
+# Back-end Development
 
 ### Install build requirements
 
@@ -28,14 +28,6 @@ Install [Homebrew](https://brew.sh/) if you don't already have it installed. The
 
 ```bash
 brew install node
-```
-
-### Install pnpm
-
-The install instructions are [here](https://pnpm.io/installation), or you can run
-
-```bash
-npm install -g pnpm
 ```
 
 ### Setup PostgreSQL database
@@ -111,7 +103,6 @@ Clone frontend and backend code to local folders. Be sure to include `--recursiv
 
 ```bash
 git clone https://github.com/LemmyNet/lemmy.git --recursive
-git clone https://github.com/LemmyNet/lemmy-ui.git --recursive
 ```
 
 ### Backend development
