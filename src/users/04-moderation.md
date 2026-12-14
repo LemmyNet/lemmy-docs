@@ -33,3 +33,15 @@ All moderation actions are taken in the context menu of posts or comments. Click
 | Purge user         | Completely delete the user, including all posts and uploaded media. Use with caution.                                                                | Admin            |
 | Purge post/comment | Completely delete the post, including attached media.                                                                                                | Admin            |
 | Appoint as admin   | Gives the user administrator status                                                                                                                  | Admin            |
+
+## Community visibility
+
+Community moderators can limit who can view, or interact with, content in their communities, with the following types:
+
+| Visibility           | Description                                                                        |
+| -------------------- | ---------------------------------------------------------------------------------- |
+| Public               | Any local or federated user can view and interact.                                 |
+| Unlisted             | Doesn't show up in public feeds, except to subscribed users.                       |
+| Local-only (public)  | Only visible to local (IE not federated) users. Not-logged-in users can also view. |
+| Local-only (private) | Only visible to local, logged-in users.                                            |
+| Private              | Only visible to users approved by a mod.                                           |
