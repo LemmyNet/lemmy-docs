@@ -94,7 +94,7 @@ cd docker
 
 Then open [localhost:1236](http://localhost:1236) in your browser.
 
-Building with Docker is relatively slow. To get faster builds you need to use [local development](02-local-development.md) instead.
+Building with Docker is relatively slow. To get faster builds you need to use [back-end development](02-back-end-development.md) instead.
 
 ## Federation Development
 
