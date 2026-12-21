@@ -2,7 +2,7 @@
 
 Make sure you have both docker and docker-compose(>=`2.0`) installed. On Ubuntu, just run `apt install docker-compose-v2 docker.io`. On Debian, you need to install Docker [using their official installation instructions and custom `apt` repo](https://docs.docker.com/engine/install/debian/).
 
-Create a folder for the lemmy files. The location doesn't matter. You can put this anywhere you want, for example under `/srv/`:
+Create a folder for the Lemmy files. The location doesn't matter. You can put this anywhere you want, for example under `/srv/`:
 
 ```bash
 mkdir lemmy
